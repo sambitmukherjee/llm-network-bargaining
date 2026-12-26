@@ -1,0 +1,22 @@
+kind: llm
+name: llm_small
+seed: 20261226
+networks: [line3]
+knowledge: [full_map, own_links]
+episodes: 2
+rounds: 4
+models:
+  participant:
+    provider: openai
+    # The default command is an offline fixture. Set your own model for --live.
+    model_id: replace-with-your-model
+    reasoning_effort: "none"
+    max_completion_tokens: 300
+    prompt_cache: implicit
+    # Zero means this example is unpriced; supply current rates for estimates.
+    price_input_per_m: 0
+    price_cached_input_per_m: 0
+    price_output_per_m: 0
+assignments:
+  - name: participant
+    default: participant

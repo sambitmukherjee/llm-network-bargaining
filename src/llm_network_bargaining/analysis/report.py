@@ -481,7 +481,7 @@ def write_study_report(roots: Sequence[str | Path], out: str | Path, *, include_
     return path
 
 
-def write_notebook(path: str | Path = "notebooks/analysis.ipynb") -> Path:
+def write_notebook(path: str | Path = "outputs/notebooks/analysis.ipynb") -> Path:
     """Write nbformat-4 JSON with stable cell IDs and no execution outputs."""
     cells = []
 
@@ -497,12 +497,10 @@ def write_notebook(path: str | Path = "notebooks/analysis.ipynb") -> Path:
     cell("markdown", "# Network bargaining analysis\nRebuild the saved tables and figures from logs. Dry runs are scripted-bot checks, not study results. No API calls are made.")
     cell("code", '''import json, os
 from pathlib import Path
-PROJECT = Path.cwd()
-if not (PROJECT / "pyproject.toml").exists() and (PROJECT.parent / "pyproject.toml").exists():
-    PROJECT = PROJECT.parent
-raw_roots = os.environ.get("LNB_ROOTS", str(PROJECT / "runs"))
+PROJECT = next((p for p in (Path.cwd(), *Path.cwd().parents) if (p / "pyproject.toml").exists()), Path.cwd())
+raw_roots = os.environ.get("LNB_ROOTS", str(PROJECT / "data/llm"))
 ROOTS = json.loads(raw_roots) if raw_roots.lstrip().startswith("[") else raw_roots.split(os.pathsep)
-OUT = Path(os.environ.get("LNB_OUT", str(PROJECT / "analysis_notebook")))
+OUT = Path(os.environ.get("LNB_OUT", str(PROJECT / "outputs/analysis_notebook")))
 INCLUDE_DRY = os.environ.get("LNB_INCLUDE_DRY", "0").lower() in ("1", "true", "yes")
 SEED, BOOT = 1, 2000
 display = globals().get("display", print)''')
@@ -570,7 +568,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             command.add_argument("--notes", type=Path)
             command.add_argument("--configs", nargs="+")
     notebook = commands.add_parser("notebook")
-    notebook.add_argument("--out", type=Path, default=Path("notebooks/analysis.ipynb"))
+    notebook.add_argument("--out", type=Path, default=Path("outputs/notebooks/analysis.ipynb"))
     args = parser.parse_args(argv)
     try:
         if args.command == "notebook":

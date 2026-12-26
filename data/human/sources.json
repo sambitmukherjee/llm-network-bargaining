@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "network_access": "Explicit acquisition only; never implicit during tests or reproduction.",
+  "sources": [
+    {
+      "id": "south_carolina_three.zip",
+      "kind": "external_raw_records_acquisition_required",
+      "path": "outputs/acquired/human/south_carolina_three.zip",
+      "url": "https://www.sscnet.ucla.edu/soc/groups/mathsoc/databank/jskvoretz2012/Three.php",
+      "bytes": 177479,
+      "sha256": "dbbe5ef4aa053ba1e8521826709eb5928196ef7f4f8e311c3d40135637e37b56",
+      "redistributed": false,
+      "availability": "original local bytes verified; remote URLs not freshly requested",
+      "redistribution": "not established; proposed acquisition input, not included public bytes"
+    },
+    {
+      "id": "south_carolina_four.zip",
+      "kind": "external_raw_records_acquisition_required",
+      "path": "outputs/acquired/human/south_carolina_four.zip",
+      "url": "https://www.sscnet.ucla.edu/soc/groups/mathsoc/databank/jskvoretz2012/Four.php",
+      "bytes": 719704,
+      "sha256": "7cfbaf6b4c09c9280e2ee8bbdbf8e845cde84f5b474f5dbdae75db0c14e8d68e",
+      "redistributed": false,
+      "availability": "original local bytes verified; remote URLs not freshly requested",
+      "redistribution": "not established; proposed acquisition input, not included public bytes"
+    },
+    {
+      "id": "south_carolina_five.zip",
+      "kind": "external_raw_records_acquisition_required",
+      "path": "outputs/acquired/human/south_carolina_five.zip",
+      "url": "https://www.sscnet.ucla.edu/soc/groups/mathsoc/databank/jskvoretz2012/Five.php",
+      "bytes": 474133,
+      "sha256": "e1660530c8a125e2a5f7a2ca41bb3247ba930fd76b8ee6565ba27618fdd0c3a0",
+      "redistributed": false,
+      "availability": "original local bytes verified; remote URLs not freshly requested",
+      "redistribution": "not established; proposed acquisition input, not included public bytes"
+    },
+    {
+      "id": "charness_2007_corrected_data.txt",
+      "kind": "external_raw_records_acquisition_required",
+      "path": "outputs/acquired/human/charness_2007_corrected_data.txt",
+      "url": "https://gfrechette.com/data/Charness_2007b_data.txt",
+      "bytes": 64417,
+      "sha256": "b5270f13072b0980ba7ecbb15db0e8cddb029de49ad0b4087fe49660a4b32719",
+      "redistributed": false,
+      "availability": "original local bytes verified; remote URL not freshly requested",
+      "redistribution": "not established; proposed acquisition input, not included public bytes"
+    }
+  ]
+}

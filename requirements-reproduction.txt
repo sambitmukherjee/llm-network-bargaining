@@ -1,0 +1,14 @@
+# Scientific environment validated by fresh installation on Python 3.14.3, macOS arm64.
+# Direct scientific dependency pins; each run records its resolved environment.
+numpy==2.5.0
+pandas==3.1.0
+scipy==1.18.0
+networkx==3.6.1
+matplotlib==3.11.2
+pydantic==2.13.4
+PyYAML==6.0.3
+openai==3.42.0
+statsmodels==0.15.0
+fonttools==4.68.0
+Pillow==13.0.0
+-e .

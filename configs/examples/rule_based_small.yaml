@@ -1,0 +1,9 @@
+kind: rule_based
+name: rule_based_small
+seed: 20261226
+seed_scheme: new
+networks: [line3, star4]
+knowledge: [full_map]
+episodes: 2
+rounds: 24
+policies: [equal_split, zero_intelligence, adaptive_aspiration]

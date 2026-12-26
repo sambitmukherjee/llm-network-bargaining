@@ -69,7 +69,7 @@ def main(argv: Sequence[str] | None = None) -> int:
                 print(f"{condition} | {len(group)} | {cost:.7f} | {subtotal:.7f}")
             print(f"Estimated total: ${total:.7f}")
             return 0
-        root = args.out or Path("runs_dry" if args.command == "run" and args.dry_run else "runs")
+        root = args.out or Path("outputs/legacy/runs_dry" if args.command == "run" and args.dry_run else "outputs/legacy/runs")
         dry = args.dry_run is not None if args.command == "run" else None
         validate_logs(configs, root, dry)
         if dry:

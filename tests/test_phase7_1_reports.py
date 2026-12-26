@@ -1,6 +1,7 @@
 """Phase 7.1 report layouts and regressions against the original bot outcomes."""
 
 import json
+from decimal import Decimal
 from pathlib import Path
 import re
 import asyncio
@@ -156,7 +157,9 @@ def test_all_count_cells_and_cost_totals(reports71):
         assert total['config_name'] == 'total'
         source = json.loads((reports71[name].parent / 'analysis/diagnostics.json').read_text())['costs']
         for column in report.COST_COLUMNS[4:]:
-            assert float(total[column]) == pytest.approx(sum(float(row[column]) for row in costs), abs=.0001)
+            # Compare displayed decimal values without binary rounding at the tolerance boundary.
+            shown_rows = sum((Decimal(row[column]) for row in costs), Decimal(0))
+            assert abs(Decimal(total[column]) - shown_rows) <= Decimal('0.0001')
             assert total[column] == report._format(sum(row[column] for row in source), column=column)
         if expected:
             assert tuple(int(total[column]) for column in ('calls', 'prompt_tokens', 'completion_tokens')) == expected

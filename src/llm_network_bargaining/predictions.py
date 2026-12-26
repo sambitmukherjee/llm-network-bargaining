@@ -162,7 +162,7 @@ def write_predictions(out: str | Path, tags: Sequence[str] | None = None) -> Non
 def main(argv: Sequence[str] | None = None) -> None:
     """Parse the prediction-table CLI arguments and write its three outputs."""
     parser = argparse.ArgumentParser(description="Generate network bargaining predictions.")
-    parser.add_argument("--out", type=Path, default=Path("predictions"))
+    parser.add_argument("--out", type=Path, default=Path("outputs/predictions"))
     parser.add_argument("--tag", action="append", help="Keep networks with any supplied tag.")
     arguments = parser.parse_args(argv)
     write_predictions(arguments.out, arguments.tag)

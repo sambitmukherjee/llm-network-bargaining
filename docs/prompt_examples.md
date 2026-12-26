@@ -1,4 +1,8 @@
-## EX1
+# Example decision prompts
+
+These nine examples illustrate the prompt format, available information, history and legal replies. They show 12-round games. The submitted study used 24 rounds; its exact task and settings are in Appendix B of the [paper](../paper/social_sim_2027/Mukherjee.pdf). The example IDs in parentheses match the scenarios in [the prompt example definitions](../src/llm_network_bargaining/_prompt_examples.py).
+
+## Opening turn with the full network (EX1)
 
 ```text
 You are agent Orsa. You earn points by making deals with your neighbours.
@@ -19,7 +23,7 @@ For an offer, my_points is the whole number of points you keep; the neighbour ge
 You can offer only to neighbours not yet done this round. For an accept, "to" names the neighbour whose offer you accept. For a pass, "to" and "my_points" are ignored. Any invalid action counts as a pass.
 ```
 
-## EX2
+## History and a standing offer with own-links information (EX2)
 
 ```text
 You are agent Talin. You earn points by making deals with your neighbours.
@@ -46,7 +50,7 @@ For an offer, my_points is the whole number of points you keep; the neighbour ge
 You can offer only to neighbours not yet done this round. For an accept, "to" names the neighbour whose offer you accept. For a pass, "to" and "my_points" are ignored. Any invalid action counts as a pass.
 ```
 
-## EX3
+## Final-phase decision with an incoming offer (EX3)
 
 ```text
 You are agent Pell. You earn points by making deals with your neighbours.
@@ -78,7 +82,7 @@ For an offer, my_points is the whole number of points you keep; the neighbour ge
 You can offer only to neighbours not yet done this round. For an accept, "to" names the neighbour whose offer you accept. For a pass, "to" and "my_points" are ignored. Any invalid action counts as a pass.
 ```
 
-## EX4
+## Last-round decision with own-links information (EX4)
 
 ```text
 You are agent Orsa. You earn points by making deals with your neighbours.
@@ -112,7 +116,7 @@ For an offer, my_points is the whole number of points you keep; the neighbour ge
 You can offer only to neighbours not yet done this round. For an accept, "to" names the neighbour whose offer you accept. For a pass, "to" and "my_points" are ignored. Any invalid action counts as a pass.
 ```
 
-## G5
+## Own-links view with several neighbors (G5)
 
 ```text
 You are agent Bexa. You earn points by making deals with your neighbours.
@@ -134,7 +138,7 @@ For an offer, my_points is the whole number of points you keep; the neighbour ge
 You can offer only to neighbours not yet done this round. For an accept, "to" names the neighbour whose offer you accept. For a pass, "to" and "my_points" are ignored. Any invalid action counts as a pass.
 ```
 
-## G6_OWN
+## Five-node-line final phase: own-links view (G6_OWN)
 
 ```text
 You are agent Lusa. You earn points by making deals with your neighbours.
@@ -161,7 +165,7 @@ For an offer, my_points is the whole number of points you keep; the neighbour ge
 You can offer only to neighbours not yet done this round. For an accept, "to" names the neighbour whose offer you accept. For a pass, "to" and "my_points" are ignored. Any invalid action counts as a pass.
 ```
 
-## G6_FULL
+## Five-node-line final phase: full-map view (G6_FULL)
 
 ```text
 You are agent Lusa. You earn points by making deals with your neighbours.
@@ -188,7 +192,7 @@ For an offer, my_points is the whole number of points you keep; the neighbour ge
 You can offer only to neighbours not yet done this round. For an accept, "to" names the neighbour whose offer you accept. For a pass, "to" and "my_points" are ignored. Any invalid action counts as a pass.
 ```
 
-## G7
+## Two-participant network (G7)
 
 ```text
 You are agent Rulo. You earn points by making deals with your neighbours.
@@ -211,7 +215,7 @@ For an offer, my_points is the whole number of points you keep; the neighbour ge
 You can offer only to neighbours not yet done this round. For an accept, "to" names the neighbour whose offer you accept. For a pass, "to" and "my_points" are ignored. Any invalid action counts as a pass.
 ```
 
-## G8
+## Own-links view with offer withdrawals and replacements (G8)
 
 ```text
 You are agent Lusa. You earn points by making deals with your neighbours.

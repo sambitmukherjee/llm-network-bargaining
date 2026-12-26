@@ -1,0 +1,45 @@
+{
+  "four_round_example": [
+    [
+      "A",
+      "B",
+      6,
+      18
+    ],
+    [
+      "A",
+      "B",
+      6,
+      18
+    ],
+    [
+      "A",
+      "B",
+      6,
+      18
+    ],
+    [
+      "B",
+      "C",
+      6,
+      18
+    ]
+  ],
+  "bootstrap_episode_end_class": [
+    2,
+    3,
+    1
+  ],
+  "bootstrap_episode_centre": [
+    20,
+    18,
+    22
+  ],
+  "outside_option_allocation": [
+    8,
+    16,
+    16,
+    8
+  ],
+  "classification": "declared_hypothetical_premises"
+}

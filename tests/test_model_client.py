@@ -6,6 +6,7 @@ from types import SimpleNamespace as NS
 
 import openai
 import pytest
+from httpx2 import Request, Response
 
 from llm_network_bargaining.model_client import (
     ChatRequest, FatalAPIError, OpenAIChatClient, TransientAPIError, Usage,
@@ -71,8 +72,9 @@ def test_missing_and_null_details_and_refusal(details: dict) -> None:
 
 @pytest.mark.parametrize("status,error_type", [(401, FatalAPIError), (429, TransientAPIError)])
 def test_status_exception_mapping_hides_raw_body(status: int, error_type: type[Exception]) -> None:
-    # These are plain data objects, not HTTP mocks or SDK clients.
-    response = NS(status_code=status, request=NS(), headers={"x-request-id": "req-99"})
+    # HTTP message values exercise SDK error handling without a client or connection.
+    request = Request("POST", "https://example.invalid/v1/chat/completions")
+    response = Response(status, request=request, headers={"x-request-id": "req-99"})
     exc = openai.APIStatusError("sensitive-error-body", response=response, body=None)
     mapped = _api_error(exc)
     assert isinstance(mapped, error_type)
@@ -81,7 +83,8 @@ def test_status_exception_mapping_hides_raw_body(status: int, error_type: type[E
 
 
 def test_other_sdk_exception_types() -> None:
-    for exc in (openai.APITimeoutError(request=NS()), openai.APIConnectionError(request=NS())):
+    request = Request("POST", "https://example.invalid/v1/chat/completions")
+    for exc in (openai.APITimeoutError(request=request), openai.APIConnectionError(request=request)):
         assert isinstance(_api_error(exc), TransientAPIError)
     assert isinstance(_api_error(openai.OpenAIError("sensitive-error-body")), FatalAPIError)
 

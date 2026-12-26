@@ -1,0 +1,120 @@
+[
+  {
+    "id": "prose/L0425",
+    "statement": "developed a network-exchange theory that uses structural relations to identify positions of power. The paper combines this theory development with two laboratory experiments using human participants. Their analysis emphasizes exclusion: the possibility that a participant will be left without an exchange because its potential partners trade elsewhere. In a theoretical analysis, developed a procedure for identifying power positions in negatively connected exchange networks, where exchanging with one partner can prevent an agent from exchanging with another . These approaches place the availability of alternative partners at the centre of the analysis.",
+    "citation_keys": [
+      "markovsky1988power",
+      "cook1992dependence",
+      "markovsky1988power"
+    ],
+    "declared_counts": [
+      {
+        "text": "two"
+      },
+      {
+        "text": "one"
+      }
+    ],
+    "source_location": "Cited primary work; citation keys refer to the submitted paper bibliography. Exact supporting pages remain unresolved where not separately documented.",
+    "classification": "published_external_facts",
+    "not_reconstructed": "Original human/LLM sessions from the cited works are not claimed as available.",
+    "verification_scope": "Preserve as attributed literature input; source-specific full-text/abstract support must be stated in data notes, not inferred from our retained episodes.",
+    "paper_source_line": 425
+  },
+  {
+    "id": "prose/L0427",
+    "statement": "provide an especially direct precedent for our experimental approach. They compared four theories of power against human bargaining data from eight experimental networks. Their network set includes the four-node line, the three-leaf star, and the stem used in our study, alongside other structures and exchange restrictions. Their eight networks are not the same set as ours, and their four theories are not the same set as our allocation benchmarks. The shared experimental idea is to compare bargaining outcomes across network positions, with the experimenter determining who can trade with whom and how bargaining takes place.",
+    "citation_keys": [
+      "skvoretz1993exclusion"
+    ],
+    "declared_counts": [
+      {
+        "text": "four"
+      },
+      {
+        "text": "eight"
+      },
+      {
+        "text": "four"
+      },
+      {
+        "text": "three"
+      },
+      {
+        "text": "eight"
+      },
+      {
+        "text": "four"
+      }
+    ],
+    "source_location": "Cited primary work; citation keys refer to the submitted paper bibliography. Exact supporting pages remain unresolved where not separately documented.",
+    "classification": "published_external_facts",
+    "not_reconstructed": "Original human/LLM sessions from the cited works are not claimed as available.",
+    "verification_scope": "Preserve as attributed literature input; source-specific full-text/abstract support must be stated in data notes, not inferred from our retained episodes.",
+    "paper_source_line": 427
+  },
+  {
+    "id": "prose/L0431",
+    "statement": "investigated how structural power translates into profit differences across six line networks. Their study provides an experimental test of network-exchange theory. studied the order of exchanges and showed that completed deals can change the bargaining power of participants who remain. In a five-node line, for example, an initial deal can leave either a pair or a three-node line among those still able to trade. Those remaining structures offer different alternatives, even though the network at the start of the round was the same.",
+    "citation_keys": [
+      "lucas2001lines",
+      "borch2009patterns"
+    ],
+    "declared_counts": [
+      {
+        "text": "six"
+      },
+      {
+        "text": "five"
+      },
+      {
+        "text": "three"
+      }
+    ],
+    "source_location": "Cited primary work; citation keys refer to the submitted paper bibliography. Exact supporting pages remain unresolved where not separately documented.",
+    "classification": "published_external_facts",
+    "not_reconstructed": "Original human/LLM sessions from the cited works are not claimed as available.",
+    "verification_scope": "Preserve as attributed literature input; source-specific full-text/abstract support must be stated in data notes, not inferred from our retained episodes.",
+    "paper_source_line": 431
+  },
+  {
+    "id": "prose/L0449",
+    "statement": "Non-cooperative bargaining models specify how offers, responses, and opportunities to trade unfold over time. analyzed alternating offers between two players whose payoffs are affected by delay. The model shows how the bargaining procedure and the players' patience determine the division of gains. Applying this approach to a network also requires rules for selecting partners and for determining what happens to the remaining network after a deal.",
+    "citation_keys": [
+      "rubinstein1982perfect"
+    ],
+    "declared_counts": [
+      {
+        "text": "two"
+      }
+    ],
+    "source_location": "Cited primary work; citation keys refer to the submitted paper bibliography. Exact supporting pages remain unresolved where not separately documented.",
+    "classification": "published_external_facts",
+    "not_reconstructed": "Original human/LLM sessions from the cited works are not claimed as available.",
+    "verification_scope": "Preserve as attributed literature input; source-specific full-text/abstract support must be stated in data notes, not inferred from our retained episodes.",
+    "paper_source_line": 449
+  },
+  {
+    "id": "prose/L0467",
+    "statement": "Social exchange is another direct connection. used a three-agent LLM society to investigate Homans' social exchange theory, including reciprocity and responses to broken commitments. Their design includes resource combinations, evolving relationships, and a distinction between negotiating an agreement and carrying it out. Our protocol instead closes a binding deal immediately when an offer is accepted. The two designs examine different aspects of social exchange: relationships and commitment in one case, and access to partners and the division of a fixed deal value in the other.",
+    "citation_keys": [
+      "wang2025exchange"
+    ],
+    "declared_counts": [
+      {
+        "text": "three"
+      },
+      {
+        "text": "two"
+      },
+      {
+        "text": "one"
+      }
+    ],
+    "source_location": "Cited primary work; citation keys refer to the submitted paper bibliography. Exact supporting pages remain unresolved where not separately documented.",
+    "classification": "published_external_facts",
+    "not_reconstructed": "Original human/LLM sessions from the cited works are not claimed as available.",
+    "verification_scope": "Preserve as attributed literature input; source-specific full-text/abstract support must be stated in data notes, not inferred from our retained episodes.",
+    "paper_source_line": 467
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "schema": "rule-based-events-v1",
+  "episodes": 24480,
+  "compressed_episode_bytes": 308462610,
+  "samples": {
+    "main": 24000,
+    "matched": 480
+  },
+  "networks": [
+    "line3",
+    "line4",
+    "line5",
+    "pair",
+    "star3",
+    "star4",
+    "stem",
+    "triangle"
+  ],
+  "policies": [
+    "adaptive_aspiration",
+    "equal_split",
+    "zero_intelligence"
+  ],
+  "episodes_per_policy": {
+    "equal_split": 8160,
+    "zero_intelligence": 8160,
+    "adaptive_aspiration": 8160
+  },
+  "main_environments": 8000,
+  "matched_environments": 160,
+  "matched_information_counts": {
+    "full_map": 240,
+    "own_links": 240
+  },
+  "inventory": {
+    "path": "data/rule_based/provenance/validated_inventory.jsonl.gz",
+    "bytes": 3070728,
+    "sha256": "5ded7cd06c867b3e1c0ac553b7646455028245775f74879417b0b86e864aff08",
+    "uncompressed_bytes": 20521835,
+    "uncompressed_sha256": "1ed25a5841fdde9b54bcd82d34b412fe7616396a0784bd3ae27d39bde2ada4db"
+  },
+  "provenance": [
+    {
+      "path": "data/rule_based/provenance/manifests/master_v1_20261217T083722.json",
+      "bytes": 59114,
+      "sha256": "50c2b8774bdd97416c0081e2316d1a0702b7141854a9a6b6a794ef9e861b5b19"
+    },
+    {
+      "path": "data/rule_based/provenance/manifest_ref.json",
+      "bytes": 128,
+      "sha256": "2a0c349dae476b47c9d49dc9b02812cc84fc1ba091d9bbb05e15329b23cf303f"
+    },
+    {
+      "path": "data/rule_based/provenance/SCHEMA.md",
+      "bytes": 5444,
+      "sha256": "30f2b8f541256c4dbbbad5c32c6aa730027db20f57f9941d36b28d99b27da128"
+    },
+    {
+      "path": "data/rule_based/provenance/approved_policies.md",
+      "bytes": 3765,
+      "sha256": "6db307a1bbea4cdc0d420bbd88c7e3e92e6ae8039b3da48e0677a77c0367126e"
+    },
+    {
+      "path": "data/rule_based/provenance/original_source_hashes.json",
+      "bytes": 11094,
+      "sha256": "3a9963bbc599090af911077cf66aec37b8d942ea80c01374f677d3566e0abb9a"
+    }
+  ],
+  "artifact_resolution": {
+    "historical_prefix": "raw/",
+    "public_prefix": "data/rule_based/"
+  },
+  "identity": "job_id and original artifact; inventory order preserved",
+  "pairing": "Three policies share each pairing_key; matched source_episode_id includes information setting. Main and matched are separate samples.",
+  "excluded": "Technical preflight, repeats, fixtures, failed/interrupted attempts and new experiments are not scientific observations.",
+  "historical_paths": "Frozen path and execution strings are provenance only; resolve LLM sources by complete source_episode_id, never by a personal absolute path."
+}

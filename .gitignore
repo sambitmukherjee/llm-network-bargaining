@@ -1,33 +1,21 @@
+# Local and generated work has explicit roots.
+/outputs/
+/local/
+/archived/local_only/
+
+# Permanent publication boundary within paper/.
+/paper/*
+!/paper/social_sim_2027/
+
+# Conventional local environments, credentials, caches and builds.
+/.venv/
 .venv/
+.env
+.env.*
 __pycache__/
 .pytest_cache/
 *.egg-info/
-build/
-dist/
+/build/
+/dist/
 .DS_Store
-.env
-.env.*
 *.partial.jsonl
-
-# Generated output folders stay local, now and for future runs.
-# Commit their contents only when explicitly requested.
-analysis*/
-notes*/
-reports*/
-runs*/
-/paper/
-
-# These are package source directories, not generated output.
-!src/llm_network_bargaining/analysis/
-!src/llm_network_bargaining/notes/
-
-# Project proposals and phase instructions stay local, including future versions.
-/older_proposals/
-/older_prompts/
-[Pp]roject_[Pp]roposal*
-[Pp]roject-[Pp]roposal*
-[Pp]hase*_[Pp]rompt*
-[Pp]hase*-[Pp]rompt*
-*[Pp]rompt*.md
-*[Pp]rompt*.txt
-!docs/prompt_examples.md

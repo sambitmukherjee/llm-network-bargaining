@@ -1,0 +1,33 @@
+{
+  "classification": "cited_approximate_historical_summaries",
+  "rows": [
+    {
+      "marker_id": "H_LINE3",
+      "network": "line3",
+      "value": "approximately 23",
+      "unit": "points of a 24-point completed deal",
+      "source": "BG introduction -> Willer1999",
+      "primary_status": "underlying chapter/experiment not isolated",
+      "interpretation": "Historical summary; not unconditional earnings or a new BG experiment"
+    },
+    {
+      "marker_id": "H_LINE4",
+      "network": "line4",
+      "value": "7/12 to 2/3",
+      "unit": "inner share against endpoint; equivalent literature range14-16points",
+      "source": "KT p. 3 -> Lucas2001 and SW1993",
+      "primary_status": "SW primary extracted separately; Lucas tables unavailable",
+      "interpretation": "Literature range, not uncertainty interval or separate dataset"
+    },
+    {
+      "marker_id": "H_LINE5",
+      "network": "line5",
+      "value": "approximately 18",
+      "unit": "points of a 24-point deal",
+      "source": "BG introduction -> Lucas2001",
+      "primary_status": "primary table unavailable",
+      "interpretation": "Historical summary; no inferred participation or unconditional ranking"
+    }
+  ],
+  "interpretation": "Declared literature inputs, not reconstructed sessions, unconditional earnings or confidence intervals."
+}

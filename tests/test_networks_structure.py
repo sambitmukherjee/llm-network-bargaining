@@ -101,5 +101,5 @@ def test_network_is_immutable_and_graphs_are_independent() -> None:
 
 def test_preexisting_hash() -> None:
     """The original theory script must remain byte-for-byte unchanged."""
-    path = Path(__file__).resolve().parents[1] / "preexisting" / "predict.py"
+    path = Path(__file__).resolve().parents[1] / "archived" / "legacy" / "preexisting" / "predict.py"
     assert hashlib.sha256(path.read_bytes()).hexdigest() == "71a6d6d81954ef303cdd6f0a345afe9a961b56a17e63ea20d81431ec833bf0ec"

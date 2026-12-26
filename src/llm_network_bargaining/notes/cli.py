@@ -37,7 +37,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         command.add_argument("--include-dry", action="store_true")
         command.add_argument("--concurrency", type=int, default=8)
         command.add_argument("--judge-config", type=Path, default=Path("configs/note_judge.yaml"))
-        command.add_argument("--out", type=Path, required=name == "code", default=Path("notes_out"))
+        command.add_argument("--out", type=Path, required=name == "code", default=Path("outputs/notes"))
         if name == "code":
             mode = command.add_mutually_exclusive_group(required=True)
             mode.add_argument("--dry-run", action="store_true")
